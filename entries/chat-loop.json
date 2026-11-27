@@ -1,39 +1,42 @@
 {
   "schemaVersion": "1.0",
   "id": "chat-loop",
-  "version": "1.0.0-cl2b",
-  "phase": "CL2-B",
-  "status": "NATIVE_INITIAL_PROJECT_CREATION_LAB_VERIFIED",
+  "version": "1.0.0-cl3",
+  "phase": "CL3",
+  "status": "NATIVE_SEQUENTIAL_TXT_LAB_VERIFIED",
   "source": {
     "repository": "alexbonemberger/skills",
-    "commit": "9f4ce438f8b9ec3609469d5fc7e04e8ee4a9c8fd",
+    "commit": "2a9f56d7dc14ea358c88331e2e03faa8cf776975",
     "skillPath": "chat-loop/chat-loop_skill.md",
-    "skillSha256": "a7346e1e8631bc8f72f0343a546c6360a847ec5105e8b90f1efeab03ce726512",
-    "url": "https://github.com/alexbonemberger/skills/blob/9f4ce438f8b9ec3609469d5fc7e04e8ee4a9c8fd/chat-loop/chat-loop_skill.md"
+    "skillSha256": "93f6588b678ab2a65001e08add7923e40115fd153a93de254552a26d13486aa1",
+    "url": "https://github.com/alexbonemberger/skills/blob/2a9f56d7dc14ea358c88331e2e03faa8cf776975/chat-loop/chat-loop_skill.md"
   },
   "evidence": {
-    "offlineTestsPassed": 46,
+    "offlineTestsPassed": 55,
     "nativePS7Tested": true,
-    "realChatDispatches": 1,
+    "realChatDispatches": 4,
     "testPath": "chat-loop/tests/test_validate.py",
     "nativeInitialExistingRegistration": true,
-    "redactedEvidencePath": "chat-loop/evidence/cl2b.json",
+    "redactedEvidencePath": "chat-loop/evidence/cl3.json",
     "nativeInitialProjectCreationLab": true,
-    "publicParameterizedAdapterNativeTested": false
+    "publicParameterizedAdapterNativeTested": false,
+    "nativeSequentialTxtLab": true,
+    "publicSequentialCoreNativeTested": false
   },
   "implemented": [
     "TXT/JSON input validation",
     "read-only selected Edge chat URL observation",
     "single-identity initial SQLite registration (ordinary and project URL grammar; project native tested)",
     "initial Project chat creation and automatic SQLite registration demonstrated in calibrated native lab",
-    "parameterized worker and proof validator (offline regression only)"
+    "parameterized worker and proof validator (offline regression only)",
+    "three-message TXT lab with SQLite reservations and UI ACK/idle observation"
   ],
   "notQualified": [
     "browser profile attestation",
     "automatic navigation to Project landing",
-    "native revalidation of parameterized adapter",
+    "native revalidation of public core",
     "general delivery and response completion",
-    "persistent workflow engine",
+    "arbitrary TXT and JSON runtime",
     "automatic successor registration and handoff",
     "error recovery and dynamic expansion",
     "multi-chat execution"

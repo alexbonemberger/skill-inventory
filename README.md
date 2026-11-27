@@ -6,6 +6,6 @@ Arquitetura: [skill](https://github.com/alexbonemberger/skill). Implementações
 
 | Skill | Estado | Entrada |
 |---|---|---|
-| chat-loop | NATIVE_INITIAL_PROJECT_CREATION_LAB_VERIFIED (CL2-B) | [registro](entries/chat-loop.json) |
+| chat-loop | NATIVE_SEQUENTIAL_TXT_LAB_VERIFIED (CL3) | [registro](entries/chat-loop.json) |
 
 Cada entrada aponta para uma versão imutável da implementação, com limites e evidências. Não incluir dados privados de execução. Este catálogo não é um runtime nem fonte de grants. Novas versões exigem atualização explícita do registro e verificação da fonte; histórico preservado pelo Git.
