@@ -1,33 +1,38 @@
 {
   "schemaVersion": "1.0",
   "id": "chat-loop",
-  "version": "1.0.0-cl2a",
-  "phase": "CL2-A",
-  "status": "NATIVE_INITIAL_EXISTING_REGISTRATION_VERIFIED",
+  "version": "1.0.0-cl2b",
+  "phase": "CL2-B",
+  "status": "NATIVE_INITIAL_PROJECT_CREATION_LAB_VERIFIED",
   "source": {
     "repository": "alexbonemberger/skills",
-    "commit": "d36c966e115b281ee265f107ece1fe81d5a0d465",
+    "commit": "9f4ce438f8b9ec3609469d5fc7e04e8ee4a9c8fd",
     "skillPath": "chat-loop/chat-loop_skill.md",
-    "skillSha256": "b804e7cbb320e20648ed48b9359159a699ede96b00a2470315c8b43bda2d12f9",
-    "url": "https://github.com/alexbonemberger/skills/blob/d36c966e115b281ee265f107ece1fe81d5a0d465/chat-loop/chat-loop_skill.md"
+    "skillSha256": "a7346e1e8631bc8f72f0343a546c6360a847ec5105e8b90f1efeab03ce726512",
+    "url": "https://github.com/alexbonemberger/skills/blob/9f4ce438f8b9ec3609469d5fc7e04e8ee4a9c8fd/chat-loop/chat-loop_skill.md"
   },
   "evidence": {
-    "offlineTestsPassed": 36,
+    "offlineTestsPassed": 46,
     "nativePS7Tested": true,
-    "realChatDispatches": 0,
+    "realChatDispatches": 1,
     "testPath": "chat-loop/tests/test_validate.py",
     "nativeInitialExistingRegistration": true,
-    "redactedEvidencePath": "chat-loop/evidence/cl2a.json"
+    "redactedEvidencePath": "chat-loop/evidence/cl2b.json",
+    "nativeInitialProjectCreationLab": true,
+    "publicParameterizedAdapterNativeTested": false
   },
   "implemented": [
     "TXT/JSON input validation",
     "read-only selected Edge chat URL observation",
-    "single-identity initial SQLite registration (ordinary and project URL grammar; project native tested)"
+    "single-identity initial SQLite registration (ordinary and project URL grammar; project native tested)",
+    "initial Project chat creation and automatic SQLite registration demonstrated in calibrated native lab",
+    "parameterized worker and proof validator (offline regression only)"
   ],
   "notQualified": [
     "browser profile attestation",
-    "automatic initial chat creation",
-    "real delivery and response confirmation",
+    "automatic navigation to Project landing",
+    "native revalidation of parameterized adapter",
+    "general delivery and response completion",
     "persistent workflow engine",
     "automatic successor registration and handoff",
     "error recovery and dynamic expansion",
