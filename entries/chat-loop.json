@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "id": "chat-loop",
+  "version": "1.0.0-cl1",
+  "phase": "CL1",
+  "status": "OFFLINE_VALIDATED",
+  "source": {
+    "repository": "alexbonemberger/skills",
+    "commit": "39385db7e004b74d0b33f0a1f8405269d9b23286",
+    "skillPath": "chat-loop/chat-loop_skill.md",
+    "skillSha256": "99f61d7c90658b84234cd576438d156d9f2c0bf076080a03e8d407e3a5622281",
+    "url": "https://github.com/alexbonemberger/skills/blob/39385db7e004b74d0b33f0a1f8405269d9b23286/chat-loop/chat-loop_skill.md"
+  },
+  "evidence": {
+    "offlineTestsPassed": 19,
+    "nativePS7Tested": false,
+    "realChatDispatches": 0,
+    "testPath": "chat-loop/tests/test_validate.py"
+  },
+  "implemented": [
+    "TXT/JSON input validation"
+  ],
+  "notQualified": [
+    "Edge/UIA",
+    "real delivery and response confirmation",
+    "persistent workflow engine",
+    "automatic successor registration and handoff",
+    "error recovery and dynamic expansion",
+    "multi-chat execution"
+  ]
+}
